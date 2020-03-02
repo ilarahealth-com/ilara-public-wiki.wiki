@@ -18,7 +18,7 @@ The app is a four module Patient Management platform Progressive Web App (PWA) t
 ## Patient
 
 ### Patients - Home
-[[images/Patients - Full Screen.png]]
+[[images/Patients.png]]
 
 ### Patients - New patient
 [[images/Patients - Add Patient.png]]
