@@ -6,13 +6,6 @@ The app is a four module Patient Management platform Progressive Web App (PWA) t
 1. The Messaging Module allows clinics to communicate through 1-way SMS with their patients. Supports creating, scheduling, editing, archiving and searching messages
 1. The Loyalty Module which supports adding and redeeming loyalty points through recording purchases. **The Loyalty module is not part of the MVP, and is not included in this project. We'll come back to you in mid March or early April to complete the Loyalty Program design**
 
-# Deliverables
-* All screens as outlined below, along with responsive versions for mobile and tablet
-* All necessary icon assets in SVG
-* All necessary image assets, in png, if applicable
-* Full colour pallet and design guidelines
-* Margins and sizes of design elements
-
 # Modules
 
 ## Patient
