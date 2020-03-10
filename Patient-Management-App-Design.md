@@ -4,7 +4,7 @@ The app is a four module Patient Management platform Progressive Web App (PWA) t
 1. The Patient Module allows clinics to add, edit, archive and search for patients
 1. The Lab Module allows the clinic to add, edit, archive and search for lab tests and results
 1. The Messaging Module allows clinics to communicate through 1-way SMS with their patients. Supports creating, scheduling, editing, archiving and searching messages
-1. The Loyalty Module which supports adding and redeeming loyalty points through recording purchases. **The Loyalty module is not part of the MVP, and is not included in this project. We'll come back to you in mid March or early April to complete the Loyalty Program design**
+1. The Loyalty Module which supports adding and redeeming loyalty points through recording purchases. **The Loyalty module is not part of the MVP**
 
 # Modules
 
